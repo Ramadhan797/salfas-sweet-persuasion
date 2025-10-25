@@ -13,9 +13,9 @@ const Index = () => {
       <PromiseSection />
       <ForgivenessButton />
       
-      <footer className="text-center py-8 px-4">
-        <p className="font-poppins text-sm text-muted-foreground">
-          Dibuat dengan ❤️ khusus untuk Salfa Farisca Difani
+      <footer className="text-center py-8 px-6 bg-background border-t border-border/30">
+        <p className="text-sm text-muted-foreground">
+          Made with love for Salfa Farisca Difani
         </p>
       </footer>
     </div>
