@@ -75,4 +75,41 @@ All colors MUST be HSL.
   .shadow-subtle {
     box-shadow: var(--shadow-subtle);
   }
+  
+  .gradient-animated {
+    background: linear-gradient(-45deg, hsl(240 10% 10%), hsl(240 8% 18%), hsl(340 75% 55% / 0.2), hsl(280 70% 60% / 0.2));
+    background-size: 400% 400%;
+    animation: gradient-shift 15s ease infinite;
+  }
+  
+  @keyframes gradient-shift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  @keyframes float-particle {
+    0%, 100% {
+      transform: translate(0, 0) rotate(0deg);
+      opacity: 0.1;
+    }
+    33% {
+      transform: translate(30px, -30px) rotate(120deg);
+      opacity: 0.3;
+    }
+    66% {
+      transform: translate(-20px, 20px) rotate(240deg);
+      opacity: 0.2;
+    }
+  }
+  
+  .particle {
+    animation: float-particle 20s ease-in-out infinite;
+  }
 }
